@@ -42,7 +42,7 @@ function Estimator() {
   const total = unit * qty * discount
   const money = n => '$' + Math.round(n).toLocaleString()
 
-  const mail = 'mailto:hmunyoki@dukaapp.online?subject=' + encodeURIComponent('Quote request') +
+  const mail = 'mailto:info@dukaappbusinesstechnologies.com?subject=' + encodeURIComponent('Quote request') +
     '&body=' + encodeURIComponent(`Material: ${material}\nSize: ${size}\nThickness: ${thickness} mm\nQuantity: ${qty}\nFinish: ${finish}\nEstimate shown: ${money(total * 0.8)} to ${money(total * 1.2)}\n\nProject details:\n`)
 
   return (
@@ -91,7 +91,7 @@ function ExportPortal() {
       ['Shipping method', f.get('mode')], ['Needed by', f.get('date')],
     ]
     const body = rows.map(r => r[0] + ': ' + r[1]).join('\n') + '\n\nDetails:\n' + f.get('details')
-    window.location.href = 'mailto:hmunyoki@dukaapp.online?subject=' + encodeURIComponent('Export inquiry ' + id + ' - ' + f.get('country')) + '&body=' + encodeURIComponent(body)
+    window.location.href = 'mailto:info@dukaappbusinesstechnologies.com?subject=' + encodeURIComponent('Export inquiry ' + id + ' - ' + f.get('country')) + '&body=' + encodeURIComponent(body)
     setRef(id)
   }
 
@@ -133,7 +133,7 @@ export default function App() {
     e.preventDefault()
     const f = new FormData(e.target)
     const body = `Name: ${f.get('name')}\nEmail: ${f.get('email')}\nPhone: ${f.get('phone')}\n\n${f.get('details')}`
-    window.location.href = 'mailto:hmunyoki@dukaapp.online?subject=' + encodeURIComponent('Quote request') + '&body=' + encodeURIComponent(body)
+    window.location.href = 'mailto:info@dukaappbusinesstechnologies.com?subject=' + encodeURIComponent('Quote request') + '&body=' + encodeURIComponent(body)
     setSent(true)
   }
 
@@ -227,7 +227,7 @@ export default function App() {
             <div>
               <h2>Tell us what you need made</h2>
               <p className="lead">950 South Pickett St<br />Alexandria, VA 22304</p>
-              <p><a href="tel:+16177771363">617-777-1363</a><br /><a href="mailto:hmunyoki@dukaapp.online">hmunyoki@dukaapp.online</a></p>
+              <p><a href="tel:+16177771363">617-777-1363</a><br /><a href="mailto:info@dukaappbusinesstechnologies.com">info@dukaappbusinesstechnologies.com</a></p>
             </div>
             <form onSubmit={submit}>
               <label>Name<input name="name" required /></label>
@@ -245,6 +245,7 @@ export default function App() {
     </>
   )
 }
+
 
 
 
