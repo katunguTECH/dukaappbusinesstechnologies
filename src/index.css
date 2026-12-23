@@ -72,3 +72,4 @@ section.wrap{padding-top:88px;padding-bottom:88px}.gallery-sec.wrap{padding-bott
 .export-form h3{font-size:1.3rem}
 .frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:600px){.frow{grid-template-columns:1fr}}
+.gallery-sec.wrap{padding-bottom:40px}

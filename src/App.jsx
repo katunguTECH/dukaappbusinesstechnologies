@@ -159,12 +159,6 @@ export default function App() {
 
         <section className="wrap gallery-sec">
           <h2>Made in our shop</h2>
-          <div className="gallery">
-            <Photo src="/images/cutting.jpeg" alt="Laser cutting sheet metal" label="Cutting" />
-            <Photo src="/images/welding.jpeg" alt="Welder joining steel parts" label="Welding" />
-            <Photo src="/images/bending.jpeg" alt="Press brake bending a steel panel" label="Bending" />
-            <Photo src="/images/finishing.jpeg" alt="Finished powder coated metal parts" label="Finishing" />
-          </div>
         </section>
 
         <section id="services" className="alt">
@@ -245,6 +239,7 @@ export default function App() {
     </>
   )
 }
+
 
 
 
